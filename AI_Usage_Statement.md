@@ -1,0 +1,9 @@
+For this project, I used ChatGPT to help me understand the xv6 codebase and work through parts of the assignment when I wasnt sure what to do next. I had already learned the basics of how memory, virtual memory, page tables, the stack, and the heap work, so I mainly wanted help connecting those concepts to the actual xv6 code.
+
+I worked through the project one part at a time, asking ChatGPT to explain the relevant functions, suggest changes, and help troubleshoot errors. It provided code examples and specific modifications for several parts of the project, especially the stack relocation and dynamic stack growth. I made these changes in my own project files on the lab computer, compiled the code, and ran the tests myself.
+
+Some of the most useful help was understanding how exec.c, proc.c, vm.c, and trap.c work together. ChatGPT also helped me figure out why certain tests were failing after moving the stack, including exectest and lazy_sbrk. instead of immediately changing everything, I shared the errors and worked through the relevant functions.
+
+One thing I found was that AI was more helpful when I asked for smaller steps rather than large blocks of code. at one point, it suggested changing several files at once, but I asked to go back to making individual changes so I could follow what was happening. I also had to correct some editing mistakes along the way.
+
+Overall, ChatGPT was useful for understanding unfamiliar code, suggesting implementations, and debugging. It did provide a significant amount of implementation guidance, but I was responsible for applying the changes, checking the results, and testing the project. I verified the changes using memtest, usertests and a recursive stack growth program. The final recursive tests completed at depths 6, 20, and 40, and the remaining usertests passed after disabling stacktest as instructed for Part E.
